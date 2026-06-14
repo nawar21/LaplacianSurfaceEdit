@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "laplacian-surface-editing"
+version = "0.1.0"
+description = "A readable from-scratch implementation of Sorkine et al., 'Laplacian Surface Editing' (SGP 2004)."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Your Name" }]
+keywords = ["geometry-processing", "mesh-editing", "laplacian", "differential-coordinates", "computer-graphics"]
+dependencies = ["numpy>=1.23", "scipy>=1.9", "matplotlib>=3.6"]
+
+[project.urls]
+"Paper" = "https://people.eecs.berkeley.edu/~jrs/meshpapers/SCOLARS.pdf"
+
+[tool.setuptools]
+packages = ["lse"]
